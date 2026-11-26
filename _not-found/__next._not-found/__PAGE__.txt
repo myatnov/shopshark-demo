@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/shopshark-demo/_next/static/chunks/10-kvwwa_-8kn.js"
+4:"/shopshark-demo/_next/static/chunks/422mh01myxjw1.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:I[22016,["$3","$4"],""]
+c:I[97367,["$3","$4"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3","$4"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3","$4"],"$12"]
+14:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"pt-header","children":["$","div",null,{"className":"container-x py-28 text-center md:py-40","children":[["$","p",null,{"className":"caps text-ink-soft","children":"Ошибка 404"}],["$","h1",null,{"className":"h-section mt-4","children":"Такой страницы нет"}],["$","p",null,{"className":"mx-auto mt-5 max-w-md text-ink-soft","children":"Возможно, товар уже убрали или ссылка набрана с ошибкой. Загляните в каталог — там много нового."}],["$","$Lb",null,{"href":"/catalog","className":"caps mt-8 inline-block rounded-full bg-ink px-9 py-4 text-cream","children":"В каталог"}]]}]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$9"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#fff9f2"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Shop Shark — лучший друг твоих подруг"}],["$","meta","1",{"name":"description","content":"Shop Shark: онлайн-бутик женской одежды из Омска. Платья, топы, костюмы и юбки. Демо-версия сайта."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/shopshark-demo/icon.svg?icon.0rwsjms6c2pcu.svg","sizes":"any","type":"image/svg+xml"}],["$","$L14","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$9"}},"a":"$@16","u":"$@17","b":"gQ7kHK0WDCOiIQr-ecU58"}
+e:null
+17:true
+9:300
+9:C
+16:0
+7:"$undefined"
+15:"$undefined"
+f:"$undefined"

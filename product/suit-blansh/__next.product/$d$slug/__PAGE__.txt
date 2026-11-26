@@ -1,0 +1,33 @@
+2:"$Sreact.fragment"
+3:"/shopshark-demo/_next/static/chunks/10-kvwwa_-8kn.js"
+4:"/shopshark-demo/_next/static/chunks/422mh01myxjw1.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+d:"/shopshark-demo/_next/static/chunks/2105eve2pcehb.js"
+e:I[22016,["$3","$4","$d"],""]
+f:I[10386,["$3","$4","$d"],"ProductGallery"]
+10:I[66471,["$3","$4","$d"],"ProductPurchase"]
+11:I[13824,["$3","$4","$d"],"ProductCard"]
+12:I[97367,["$3","$4"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$3","$4"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$3","$4"],"$18"]
+1a:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"pt-header","children":[["$","div",null,{"className":"container-x pt-6 md:pt-8","children":["$","$Le",null,{"href":"/catalog?category=suits","className":"caps inline-flex items-center gap-2 text-ink-soft transition-colors hover:text-ink","children":[["$","svg",null,{"width":16,"height":16,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.4","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","focusable":"false","children":["$","path",null,{"d":"M15 5l-7 7 7 7"}]}],"Назад"," · Костюмы"]}]}],["$","div",null,{"className":"container-x grid gap-8 pb-20 pt-5 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-16 lg:pb-32","children":[["$","$Lf",null,{"product":{"id":"p09","slug":"suit-blansh","name":"Костюм Бланш","category":"suits","price":7900,"isNew":false,"colorName":"Молочный","description":"Молочный костюм-двойка в лаконичном стиле. Сейчас раскуплен — скоро вернём в наличие.","composition":"Состав: 70% хлопок, 30% полиэстер","palette":{"from":"#efe2d2","to":"#faf3ea","garment":"#f4a9b3","shade":"#d98c98","ink":"#9a7a6a"},"stock":{"XS":0,"S":0,"M":0,"L":0,"XL":0}}}],["$","div",null,{"className":"lg:sticky lg:top-[calc(var(--strip-h)+var(--bar-h)+24px)] lg:self-start lg:pr-[8%]","children":["$","$L10",null,{"product":"$c:0:1:d:r:props:children:0:props:children:1:props:children:0:props:product"}]}]]}],["$","section",null,{"aria-labelledby":"related-title","className":"container-x pb-20 md:pb-32","children":[["$","h2",null,{"id":"related-title","className":"h-section","children":"Вам может понравиться"}],["$","ul",null,{"className":"mt-7 grid grid-cols-2 gap-x-2.5 gap-y-10 md:mt-12 md:grid-cols-4 md:gap-x-5","children":[["$","li","p07",{"children":["$","$L11",null,{"product":{"id":"p07","slug":"suit-rina","name":"Костюм Рина","category":"suits","price":8900,"isNew":true,"colorName":"Графит","description":"Костюм из жакета свободного кроя и прямых брюк. Строгий цвет и мягкая посадка — для офиса и для вечера.","composition":"Состав: 65% полиэстер, 30% вискоза, 5% эластан","palette":{"from":"#6e6468","to":"#a79ca0","garment":"#fbedef","shade":"#d9c6cb","ink":"#fbedef"},"stock":{"XS":1,"S":3,"M":4,"L":2,"XL":0}}}]}],["$","li","p08",{"children":["$","$L11",null,{"product":{"id":"p08","slug":"suit-tessa","name":"Костюм Тесса","category":"suits","price":9600,"isNew":false,"colorName":"Фисташковый","description":"Двойка фисташкового цвета: укороченный жакет и брюки с высокой посадкой. Спокойный оттенок, который освежает гардероб.","composition":"Состав: 60% вискоза, 35% полиэстер, 5% эластан","palette":{"from":"#c5d5b8","to":"#e6efdc","garment":"#fff7ec","shade":"#a9be98","ink":"#6c8460"},"stock":{"XS":0,"S":1,"M":2,"L":1,"XL":1}}}]}],["$","li","p01",{"children":["$","$L11",null,{"product":{"id":"p01","slug":"dress-leya","name":"Платье Лея","category":"dresses","price":6900,"isNew":true,"colorName":"Пудровый","description":"Лёгкое платье на тонких бретелях с мягкой расклешённой юбкой. Садится по фигуре и красиво двигается — для свиданий и прогулок.","composition":"Состав: 95% вискоза, 5% эластан","palette":{"from":"#f7c9d0","to":"#fce8ea","garment":"#fff4e6","shade":"#e7a5af","ink":"#a8606c"},"stock":{"XS":2,"S":4,"M":3,"L":1,"XL":0}}}]}],["$","li","p02",{"children":["$","$L11",null,{"product":{"id":"p02","slug":"dress-mira","name":"Платье Мира","category":"dresses","price":7400,"isNew":true,"colorName":"Молочный","description":"Атласное платье-комбинация молочного цвета. Нежный блеск ткани и чуть удлинённая спинка — выглядит дороже, чем стоит.","composition":"Состав: 100% полиэстер (атлас)","palette":"$c:0:1:d:r:props:children:0:props:children:1:props:children:0:props:product:palette","stock":{"XS":0,"S":2,"M":5,"L":2,"XL":1}}}]}]]}]]}]]}],[["$","script","script-0",{"src":"/shopshark-demo/_next/static/chunks/2105eve2pcehb.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"suit-blansh","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+1:[["children",{"s":"product","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#fff9f2"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Костюм Бланш — Shop Shark"}],["$","meta","1",{"name":"description","content":"Shop Shark: онлайн-бутик женской одежды из Омска. Платья, топы, костюмы и юбки. Демо-версия сайта."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/shopshark-demo/icon.svg?icon.0rwsjms6c2pcu.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"gQ7kHK0WDCOiIQr-ecU58"}
+14:null
+1d:true
+9:300
+9:C
+1c:0
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+15:"$undefined"

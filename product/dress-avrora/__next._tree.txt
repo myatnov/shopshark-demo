@@ -1,0 +1,13 @@
+:HL["/shopshark-demo/_next/static/chunks/2vi92joix4yhx.css","style"]
+:HL["/shopshark-demo/_next/static/media/276a8f4fe816cb6b-s.p.2v2sz4qlut9s1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shopshark-demo/_next/static/media/369631335a87ae76-s.p.1i770ixt5m62g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shopshark-demo/_next/static/media/41588bc4adb2b863-s.p.25_z0nxfvnd9o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shopshark-demo/_next/static/media/657b90f26f4750f0-s.p.25t28aocp-yrs.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shopshark-demo/_next/static/media/70e1baae5120980c-s.p.28de03t9-1qub.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shopshark-demo/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shopshark-demo/_next/static/media/a3bb0bf1b5c922b5-s.p.44bx5ajmy0ygn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/shopshark-demo/_next/static/media/f0235ff28260a036-s.p.0hea7-a0475xb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"dress-avrora","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"product","h":131136,"c":"$Q2"}]]
+0:{"b":"gQ7kHK0WDCOiIQr-ecU58","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
